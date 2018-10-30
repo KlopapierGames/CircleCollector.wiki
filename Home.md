@@ -6,10 +6,6 @@
 
 ![RECTANGLEENEMY](https://lh3.googleusercontent.com/-MdRGjdx5fQw/W9irXQSBXxI/AAAAAAAABq4/4fYJAV4Ye18eyx7X7neQ9GtgsGd0Vz06gCJoC/w740-h1730-n-rw/rectangle.png)
 
-![ENEMY](https://lh3.googleusercontent.com/-h-zXjdlMfoU/W9isOpwdB9I/AAAAAAAABr8/38te1EuAD_87i7NLkqnrji_5uNc_yk6WwCJoC/w740-h711-n-rw/enemycircle.png)
-
-![BOSS](https://lh3.googleusercontent.com/-nyZze8AFuvU/W9isRD0QJkI/AAAAAAAABsM/swTYtL_c0t0VWLTNQxlB9IIT2DgSXZkFgCJoC/w740-h705-n-rw/boss.png)
-
 
 ![SHOP](https://lh3.googleusercontent.com/-MloEI8L9YVw/W9irUWF4KlI/AAAAAAAABqg/5nPbE2hZ_1kL_Gkcem4hDs-Lo4diH2H8wCJoC/w740-h285-n-rw/shop.png)
 
@@ -41,6 +37,8 @@ your maincircle can look different, buy cases in the shop to unlock some rare an
 control your maincircle with W, A, S, D or the arrowkeys
 
 ### enemycircle
+![ENEMY](https://lh3.googleusercontent.com/-h-zXjdlMfoU/W9isOpwdB9I/AAAAAAAABr8/38te1EuAD_87i7NLkqnrji_5uNc_yk6WwCJoC/w740-h711-n-rw/enemycircle.png)
+
 eat enemycircles in the levels. You're only able to eat them if they are smaller than you!
 
 ### black holes
@@ -49,3 +47,5 @@ eat enemycircles in the levels. You're only able to eat them if they are smaller
 be careful! Its gravitational field is able to affect yours!
 
 ### boss circles
+![BOSS](https://lh3.googleusercontent.com/-nyZze8AFuvU/W9isRD0QJkI/AAAAAAAABsM/swTYtL_c0t0VWLTNQxlB9IIT2DgSXZkFgCJoC/w740-h705-n-rw/boss.png)
+
