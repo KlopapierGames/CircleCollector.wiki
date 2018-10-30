@@ -29,6 +29,7 @@ control your maincircle with W, A, S, D or the arrowkeys
 eat enemycircles in the levels. You're only able to eat them if they are smaller than you!
 
 ### black holes
+![black hole](https://lh3.googleusercontent.com/11OALsd54IsEBMgxAq3eJ2AT6TR4zbIbARCHkwpkkCLeq0-5vKeiqopCN7nQkUGepD4O29tX7-j51BuQDuAqjUGFe87AIojxcFVM=w1486-h1222-rw-no/black_hole.png)
 be careful! Its gravitational field is able to affect yours!
 
 ### boss circles
