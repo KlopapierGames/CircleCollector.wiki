@@ -20,5 +20,14 @@ open the ingame inventory by pressing SHIFT, select items by HOTKEYING(1-8) or u
 
 ## Objects in the game
 ### maincircle
+
 your maincircle can look different, buy cases in the shop to unlock some rare and fancy skins!
 control your maincircle with W, A, S, D or the arrowkeys
+
+### enemycircle
+eat enemycircles in the levels. You're only able to eat them if they are smaller than you!
+
+### black holes
+be careful! Its gravitational field is able to affect yours!
+
+### boss circles
