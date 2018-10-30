@@ -1,6 +1,6 @@
 ## Welcome to the CircleCollector wiki!
 
--> main information about the game: CircleCollector is a game created by Ruben Sidon. It has 32 different levels and a prestige system. In addition, the g![](file:///C:/Users/Sidon_000/Desktop/cc_github/maincircle.png)ame includes statistics, achievements, offline multiplayer and a shop.
+-> main information about the game: CircleCollector is a game created by Ruben Sidon. It has 32 different levels and a prestige system. In addition, the game includes statistics, achievements, offline multiplayer and a shop.
 
 ### Stats
 When you press the "STATS" button in the main menu, you will get into the stats section.
@@ -20,7 +20,7 @@ open the ingame inventory by pressing SHIFT, select items by HOTKEYING(1-8) or u
 
 ## Objects in the game
 ### maincircle
-
+![maincircle](https://plus.google.com/u/0/photos/photo/103190244897511100474/6618224316682336290?authkey=CNXXsMPPt5W_rwE)
 your maincircle can look different, buy cases in the shop to unlock some rare and fancy skins!
 control your maincircle with W, A, S, D or the arrowkeys
 
