@@ -3,6 +3,7 @@
 -> main information about the game: CircleCollector is a game created by Ruben Sidon. It has 32 different levels and a prestige system. In addition, the game includes statistics, achievements, offline multiplayer and a shop.
 
 ### Stats
+![STATS](http://prntscr.com/lcdjg8)
 When you press the "STATS" button in the main menu, you will get into the stats section.
 It shows you the following stats: level played, wins(level), fails(level), winprobability(level), eaten circles(total), average eaten circles per game(level), total playtime, total circlemoney spent(shop), opened cases(shop), items used(level)
 
