@@ -20,7 +20,7 @@ open the ingame inventory by pressing SHIFT, select items by HOTKEYING(1-8) or u
 
 ## Objects in the game
 ### maincircle
-![maincircle](https://plus.google.com/u/0/photos/photo/103190244897511100474/6618224316682336290?authkey=CNXXsMPPt5W_rwE)
+![maincircle](https://lh3.googleusercontent.com/-uIgfGyTZx4M/W9in83-z-CI/AAAAAAAABpA/--WTuWezPYk5jPBhla-xHrx3MJ1U0Zc7ACJoC/w740-h645-n-rw/maincircle.png)
 your maincircle can look different, buy cases in the shop to unlock some rare and fancy skins!
 control your maincircle with W, A, S, D or the arrowkeys
 
