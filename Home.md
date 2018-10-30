@@ -1,6 +1,6 @@
 ## Welcome to the CircleCollector wiki!
 
--> main information about the game: CircleCollector is a game created by Ruben Sidon. It has 32 different levels and a prestige system. In addition, the game includes statistics, achievements, offline multiplayer and a shop.
+-> main information about the game: CircleCollector is a game created by Ruben Sidon. It has 32 different levels and a prestige system. In addition, the g![](file:///C:/Users/Sidon_000/Desktop/cc_github/maincircle.png)ame includes statistics, achievements, offline multiplayer and a shop.
 
 ### Stats
 When you press the "STATS" button in the main menu, you will get into the stats section.
