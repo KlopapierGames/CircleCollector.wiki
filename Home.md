@@ -1,4 +1,24 @@
 ## Welcome to the CircleCollector wiki!
 
+-> main information about the game: CircleCollector is a game created by Ruben Sidon. It has 32 different levels and a prestige system. In addition, the game includes statistics, achievements, offline multiplayer and a shop.
+
 ### Stats
-oasjdoijasdojas das da sd
+When you press the "STATS" button in the main menu, you will get into the stats section.
+It shows you the following stats: level played, wins(level), fails(level), winprobability(level), eaten circles(total), average eaten circles per game(level), total playtime, total circlemoney spent(shop), opened cases(shop), items used(level)
+
+### Achievements
+When you press the "STATS" button in the main menu, you will get into the stats section. Now you just have to use the horizontal scrollbar to scroll to the next page where you can see your achievements.
+You will get CircleMoney for every achievement by clicking the box on the right side of the achievements title.
+
+### CircleMoney
+CircleMoney is the currency in the game. You get is by eating Circles in every level or unlocking achievements. Use Circlemoney to buy items and cases in the shop.
+The harder the level the higher is the amount of CircleMoney you get by eating an Circle(enemy).
+The higher your prestige the more CircleMoney you get by eating a Circle(enemy).
+
+### Ingame inventory
+open the ingame inventory by pressing SHIFT, select items by HOTKEYING(1-8) or use your mouse. ENTER or MOUSECLICK to use the item.
+
+## Objects in the game
+### maincircle
+your maincircle can look different, buy cases in the shop to unlock some rare and fancy skins!
+control your maincircle with W, A, S, D or the arrowkeys
