@@ -1,1 +1,1 @@
-visit download page https://klopapiergames.itch.io/circlecollector
+DOWNLOAD NOW https://klopapiergames.itch.io/circlecollector
