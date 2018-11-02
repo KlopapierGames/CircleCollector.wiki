@@ -7,6 +7,9 @@ Main information about the game: CircleCollector is a game created by **Ruben Si
 * press **F3+C** to mark the hitboxes and the black holes gravity zone
 * press **F3+E** to stop marking
 
+### Low graphics mode
+The low graphics option is there to not load animations for all skins when entering the shop. Your current selected skin will always be loaded at the start of the game. Otherwise, in the settings of the offline multiplayer you can load the skins separately.
+
 ### Stats
 <img src="https://lh3.googleusercontent.com/-OSGUiG7B0zM/W9irudVFAeI/AAAAAAAABrk/X354nouoo8MdGUejxMfTQoQRqr0u0-qZACJoC/w740-h296-n-rw/stats.png" data-canonical-src="https://lh3.googleusercontent.com/-OSGUiG7B0zM/W9irudVFAeI/AAAAAAAABrk/X354nouoo8MdGUejxMfTQoQRqr0u0-qZACJoC/w740-h296-n-rw/stats.png" width="510" height="200" />
 
