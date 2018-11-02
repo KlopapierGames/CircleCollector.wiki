@@ -1,6 +1,8 @@
 ## Welcome to the CircleCollector wiki!
 Main information about the game: CircleCollector is a game created by **Ruben Sidon**. It has 32 different levels and a prestige system. In addition, the game includes statistics, achievements, offline multiplayer and a shop with cases and skins.
 
+Watch the official CircleCollector Trailer: https://www.youtube.com/watch?v=SO5O9e9rQz4
+
 ### Controls
 * move your maincircle with **W**, **A**, **S**, **D** or **ARROWKEYS**
 * open the ingame inventory with **SHIFT** (**ENTER** to use the selected item)
@@ -45,7 +47,7 @@ Play the offline multiplayer just switching to the second page of the level sele
 <img src="https://lh3.googleusercontent.com/-uIgfGyTZx4M/W9in83-z-CI/AAAAAAAABpA/--WTuWezPYk5jPBhla-xHrx3MJ1U0Zc7ACJoC/w740-h645-n-rw/maincircle.png" data-canonical-src="https://lh3.googleusercontent.com/-uIgfGyTZx4M/W9in83-z-CI/AAAAAAAABpA/--WTuWezPYk5jPBhla-xHrx3MJ1U0Zc7ACJoC/w740-h645-n-rw/maincircle.png" width="350" height="330" />
 
 your maincircle can look different, buy cases in the shop to unlock some rare and fancy skins!
-control your maincircle with W, A, S, D or the arrowkeys
+control your maincircle with **W**, **A**, **S**, **D** or **ARROWKEYS**.
 
 ### Enemycircle
 <img src="https://lh3.googleusercontent.com/-h-zXjdlMfoU/W9isOpwdB9I/AAAAAAAABr8/38te1EuAD_87i7NLkqnrji_5uNc_yk6WwCJoC/w740-h711-n-rw/enemycircle.png" data-canonical-src="https://lh3.googleusercontent.com/-h-zXjdlMfoU/W9isOpwdB9I/AAAAAAAABr8/38te1EuAD_87i7NLkqnrji_5uNc_yk6WwCJoC/w740-h711-n-rw/enemycircle.png" width="350" height="330" />
@@ -67,10 +69,48 @@ Try not to collide with them!
 ### Laser
 <img src="https://lh3.googleusercontent.com/-9mJW56x7KxU/W9irZnWvwKI/AAAAAAAABrI/KpAwvq7YiPQh7OeRK4o-g9BT5NHNPvDxgCJoC/w740-h208-n-rw/laser.png" data-canonical-src="https://lh3.googleusercontent.com/-9mJW56x7KxU/W9irZnWvwKI/AAAAAAAABrI/KpAwvq7YiPQh7OeRK4o-g9BT5NHNPvDxgCJoC/w740-h208-n-rw/laser.png" width="400" height="200" />
 
-Lasers are able to move up and down or left and right
+Lasers are able to move up and down or left and right.
 
 ### Rectangle enemy
 <img src="https://lh3.googleusercontent.com/-MdRGjdx5fQw/W9irXQSBXxI/AAAAAAAABq4/4fYJAV4Ye18eyx7X7neQ9GtgsGd0Vz06gCJoC/w740-h1730-n-rw/rectangle.png" data-canonical-src="https://lh3.googleusercontent.com/-MdRGjdx5fQw/W9irXQSBXxI/AAAAAAAABq4/4fYJAV4Ye18eyx7X7neQ9GtgsGd0Vz06gCJoC/w740-h1730-n-rw/rectangle.png" width="250" height="580" /> 
 
 Just don't hit it! Never!
 Press **F3+C** to mark their hitbox. Press **F3+E** to end that.
+
+
+## Cases
+### Random Skin Case
+costs: 15 CM
+Chances: 70% blue
+         22,5% purple
+          7% pink
+          0,5% red
+
+### Advanced Skin Case
+costs: 25 CM
+Chances: 50% blue
+         30% purple
+         17% pink
+          3% red
+### Lucky Skin Case
+costs: 50 CM
+Chances:  6% blue
+         84% purple
+          5% pink
+          5% red
+
+## Items
+### Slow Down
+costs: 15 CM
+Slow Down is very useful for difficult levels.
+Use it to slide slower around the curves!
+
+### Less Mass
+costs: 10 CM
+By Less Mass you lose a lot of weight!
+It makes you slim and you'll love it!
+
+### More Mass
+costs: 10 CM
+By More Mass you win a lot of weight!
+This can be very useful some times!
