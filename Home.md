@@ -35,6 +35,7 @@ You will get CircleMoney for every achievement by clicking the box on the right 
 CircleMoney is the currency in the game. You get it by eating circles in every level or unlocking achievements. Use Circlemoney to buy items and cases in the shop.
 The harder the level the higher is the amount of CircleMoney you get by eating an Circle(enemy).
 The higher your prestige the more CircleMoney you get by eating a Circle(enemy).
+There are a few other ways to get Circlemoney but they're secret.
 
 ### Ingame inventory
 open the ingame inventory by pressing SHIFT, select items by HOTKEYING(1-8) or use your mouse. ENTER or MOUSECLICK to use the item.
