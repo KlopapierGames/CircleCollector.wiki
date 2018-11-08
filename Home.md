@@ -1,6 +1,8 @@
 ## Welcome to the CircleCollector wiki!
 Main information about the game: CircleCollector is a game created by **Ruben Sidon**. It has 32 different levels and a prestige system. In addition, the game includes statistics, achievements, offline multiplayer and a shop with cases and skins.
 
+release: 11/9/2018  (german: 09.11.2018)
+
 Watch the official CircleCollector Trailer: https://www.youtube.com/watch?v=SO5O9e9rQz4
 
 ### Controls
