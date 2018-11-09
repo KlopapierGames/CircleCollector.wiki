@@ -3,6 +3,8 @@ Main information about the game: CircleCollector is a game created by **Ruben Si
 
 release: 11/9/2018  (german: 09.11.2018)
 
+Report bugs: https://github.com/KlopapierGames/CircleCollector/issues/new
+
 Watch the official CircleCollector Trailer: https://www.youtube.com/watch?v=SO5O9e9rQz4
 
 ### Controls
