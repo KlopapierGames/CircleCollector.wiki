@@ -3,7 +3,7 @@ Main information about the game: CircleCollector is a game created by **Ruben Si
 
 release: 11/9/2018  (german: 09.11.2018)
 
-newest version: **version 1.2.2**  (left bottom corner in main menu)
+newest version: **version 1.2.3**  (left bottom corner in main menu)
 
 HOW TO NOT LOSE YOUR SCORE WHEN UPDATING THE VERSION: https://youtu.be/Sa_ENmndj5g
 (go to folder data and copy save.bin, then download newest version and replace old save.bin with new one(same folder))
