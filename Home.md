@@ -22,7 +22,7 @@ Watch the official CircleCollector Trailer: https://www.youtube.com/watch?v=SO5O
 The low graphics option is there to not load animations for all skins when entering the shop. Your current selected skin will always be loaded at the start of the game. Otherwise, in the settings of the offline multiplayer you can load the skins separately.
 
 ### Stats
-<img src="https://lh3.googleusercontent.com/-OSGUiG7B0zM/W9irudVFAeI/AAAAAAAABrk/X354nouoo8MdGUejxMfTQoQRqr0u0-qZACJoC/w740-h296-n-rw/stats.png" data-canonical-src="https://lh3.googleusercontent.com/-OSGUiG7B0zM/W9irudVFAeI/AAAAAAAABrk/X354nouoo8MdGUejxMfTQoQRqr0u0-qZACJoC/w740-h296-n-rw/stats.png" width="510" height="200" />
+<img src="https://i.imgur.com/zvacEVR.jpg" width="510" height="200" />
 
 When you press the "STATS" button in the main menu, you will get into the stats section.
 It shows you the following stats: level played, wins(level), fails(level), winprobability(level), eaten circles(total), average eaten circles per game(level), total playtime, total circlemoney spent(shop), opened cases(shop), items used(level)
